@@ -82,3 +82,29 @@ osm-pbf-parser/
 Данные OpenStreetMap распространяются на условиях лицензии [ODbL](https://www.openstreetmap.org/copyright).
 
 © OpenStreetMap contributors
+
+## Установка зависимостей
+
+Для запуска инструмента рекомендуется использовать отдельное виртуальное окружение с Python 3.12.
+
+Пример установки с использованием Conda:
+
+1. Создать виртуальное окружение:
+
+```bash
+conda create -n osm-parser python=3.12
+```
+
+2. Активировать окружение:
+
+```bash
+conda activate osm-parser
+```
+
+3. Установить зависимости из корневой директории проекта:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+4. Выбрать созданное окружение `osm-parser` в качестве ядра Jupyter Notebook.
