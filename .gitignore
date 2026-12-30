@@ -1,0 +1,15 @@
+# Local data and processing results
+data/
+*.pbf
+*.gpkg
+*.gpkg-*
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+
+# Windows
+desktop.ini
+Thumbs.db
