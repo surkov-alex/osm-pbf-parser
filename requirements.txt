@@ -1,0 +1,6 @@
+# Python 3.12
+pyrosm==0.20.0
+geopandas==1.2.0
+pandas==3.0.6
+fiona==1.10.1
+ipykernel==7.4.0
